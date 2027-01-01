@@ -1,36 +1,35 @@
 # PlotPilot
 
-A Claude skill that validates a short-form drama idea before you spend generations, then locks it into a shot list and copy-paste image/video prompts.
+One skill for short-form drama end to end. It validates a micro drama idea before you spend generation credits, scores it SHIP, FIX or KILL, then builds the episode: twist plan, script, cast bible, shot list, prompts, clip 1 test, edit, posting manifest and retention read. No separate micro drama skill needed.
 
 ## What it does
 
-1. **Analyze** — turn a raw idea into a Story Card.
-2. **Score** — rate it on six weighted criteria and get a SHIP / FIX / KILL verdict.
-3. **Fix** — get specific before/after rewrites for weak criteria.
-4. **Lock** — get a character bible, shot list, image prompts and video prompts.
-5. **Generate** — get copy-paste prompts per tool, plus a posting kit.
-
-## Optional modules
-
-Hook variants, A/B idea comparison, series arc planner, continuity checker, retention beat map, compliance check.
+1. **Story Card** - logline, want, obstacle, stakes, hook, twist, ending, one specific detail.
+2. **Score** - six weighted criteria plus a micro drama cross-check out of 35, one-line verdict by default.
+3. **Fix** - before and after rewrites for weak criteria, biggest gain first.
+4. **Twist plan** - whole story first, hook, suspense, surprise, handoff ledger between episodes.
+5. **Script** - dialogue read aloud, runtime estimate, risky-shot table, generation units.
+6. **Lock** - cast bible, voice cards, room and props, picture fixes before clips.
+7. **Clip 1 test** - generate the first clip only, QC dialogue and faces, then spend on the rest.
+8. **Edit and post** - captions, loudness, AI disclosure, per-platform manifest, retention review.
 
 ## Install
 
-Copy the `plotpilot` folder into your Claude skills directory, or point Claude at `SKILL.md`.
+Copy this folder into your skills directory, or point your agent at `SKILL.md`.
 
 ## Files
 
-- `SKILL.md` — the skill instructions
-- `references/rubric.md` — scoring rubric
-- `references/tropes.md` — viral drama trope library
-- `references/prompt-templates.md` — image/video prompt templates
-- `references/platform-presets.md` — platform durations and formats
+- `SKILL.md` - the one skill, idea to posted episode
+- `references/rubric.md` - scoring rubric
+- `references/tropes.md` - drama trope library
+- `references/prompt-templates.md` - bible, image, video and posting templates
+- `references/platform-presets.md` - platform durations and formats
 
 ## What it does not do
 
-- It does not generate video. It delivers prompts.
-- It does not access live viral data or guarantee revenue.
+- It does not access live viral data or guarantee views, revenue or followers.
 - It does not invent testimonials, income figures or guarantees.
+- It scores the idea as written, not the better version in your head.
 
 ## License
 

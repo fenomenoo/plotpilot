@@ -1,113 +1,93 @@
 ---
 name: plotpilot
-description: Validate a short-form drama idea before you spend generations, then lock it into a shot list and copy-paste image/video prompts. Use when someone has a drama, story, or skit idea for TikTok, Reels, Shorts or a faceless drama channel and wants to know if it will work, what to fix, and exactly what prompts to generate. Also use for series arcs, hook variants, A/B idea comparison, continuity checks, and posting kits.
+description: One skill for short-form drama end to end. Validate an idea before spending generation credits, score it SHIP, FIX or KILL, then build the micro drama episode: twist plan, script, cast bible, shot list, prompts, clip 1 test, edit, posting manifest and retention read. Use for micro drama, serialized story and skit ideas for TikTok, Reels, Shorts and Facebook, hook variants and A/B idea comparison.
 ---
 
 # PlotPilot
 
-A five-phase system that turns a raw drama idea into a validated, locked, generation-ready package. It does not generate video. It decides whether the idea is worth generating, fixes what is weak, then writes every prompt.
+One skill, not a stack of separate drama skills. It decides if an idea deserves credits, time or a posting slot, fixes what is weak, then builds the episode. Quality lives before generation: the first steps cost no video credits. Never promise viral, revenue or followers. Reference pages prove distribution, not income.
 
-## When to use
+Labour split: the agent writes, scores, plans and checks. The creator decides what feels off. Every fix note says where, what is wrong, what instead, and what stays unchanged. One change at a time in pictures and clips. State the price before any remake.
 
-- "Is this drama idea good?"
-- "Will this skit work on TikTok?"
-- "Give me the prompts to generate this story."
-- "Turn this idea into a series."
-- "Compare these two ideas."
+## 1. Story Card
 
-## The five phases
+Always start here, keep it short: logline (protagonist + want + obstacle + stakes), protagonist want and flaw, obstacle, concrete stakes, hook in the first 1 to 3 seconds, twist, ending, setting, one specific detail that stops it being generic, and the trope engine named (betrayal, hidden truth, class and money, revenge, sacrifice, mistaken identity). See `references/tropes.md`.
 
-Run them in order. Do not skip to prompts before the idea is locked.
+Cannot fill the card means the idea is too thin, say so plainly. No specific detail means generic, send it to Fix. References give skeleton only, never the exact story, script, faces or setting. Invented adults only, no real likeness.
 
-### Phase 1 — ANALYZE
+## 2. Score gate
 
-Take the raw idea (one to three sentences). Produce a **Story Card**:
+Weights: Hook 25, Stakes 20, Twist 20, Relatability 15, Retention 10, Shareability 10. Each scored 1 to 10. See `references/rubric.md`.
 
-```
-LOGLINE: one sentence, protagonist + want + obstacle + stakes
-PROTAGONIST: name, age, want, flaw
-ANTAGONIST / OBSTACLE: who or what blocks her
-CONFLICT: the central clash
-STAKES: what she loses if she fails
-HOOK: the first 3 seconds, in one line
-TWIST: the turn the viewer does not see coming
-ENDING: the payoff or gut-punch
-SETTING: place, time, tone
-```
+- 8.0+ SHIP. 5.0 to 7.9 FIX, then re-score. Below 5.0 KILL.
+- Two criteria below 5 is KILL regardless of total.
+- A strong hook can carry a weak twist, never weak stakes.
+- Micro drama cross-check out of 35: hook, stakes, twist, relatability, pace, dialogue, shareability, 0 to 5 each. 28+ ship, 18 to 27 fix, below 18 kill. Both gates must pass to spend credits.
 
-If the idea is too thin to fill the card, say so and ask for the missing piece. Do not invent a story the user did not give.
+Score honestly, score the idea as written and not the better version in your head. A score is a story opinion, not a views prediction. Show one line by default: total, verdict, weakest criterion. Full table only on FIX or KILL, a criterion below 7, or request.
 
-### Phase 2 — SCORE
+## 3. Fix and sharpen
 
-Score the Story Card against the rubric in `references/rubric.md`. Six criteria, weighted, each 1-10. Show the table, the weighted total out of 10, and a verdict:
+Fix only weak criteria, biggest gain first: WEAK, WHY in one line, BEFORE line or frame, AFTER line or frame. Re-score. Still below ship with scarce credits means do not generate, bring a fix or kill call with numbers.
 
-- **SHIP** (8.0+): generate it.
-- **FIX** (5.0-7.9): fix the weak criteria first.
-- **KILL** (below 5.0): the idea needs a new core, not a polish.
+Two sharpened versions only when the hook or core choice is genuinely unclear, each with opening moment and exact first line. The creator picks or mixes. Clear winner means one version, move.
 
-Be honest. A generous score wastes the user's generation budget.
+## 4. Twist plan and handoff ledger
 
-### Phase 3 — FIX
+Tell the whole story including the ending first. Beats with the last second of each: what changes, what is lost, what question opens. Hook in the first 1 to 3 seconds with the dilemma in frame one, suspense through one unanswered question, twist near the midpoint that re-reads earlier beats, second turn late, cut mid-decision. The ending creates anticipation without announcing the next episode.
 
-For every criterion scoring below 7, give a specific fix in this format:
+Logic check: why not the obvious authority, why lie, what the liar gains. Paperwork twists become object and action twists: a pen, a packed bag, a phone on speaker.
 
-```
-WEAK: <criterion> scored <n>/10
-WHY: <one line on what is wrong>
-FIX: <the concrete change>
-BEFORE: <the current line>
-AFTER: <the rewritten line>
-```
+Handoff ledger, checked before writing and written again at episode end: exact physical state at the cut, who knows what, who holds which prop or document, unpaid setup and payoff items, what the next episode must answer first. The next episode pays that off in its first beats, no repeated hesitation. One story runs 2 episodes, max 3 to 4, then a new story unless numbers say otherwise. Each episode opens a bigger question than it closes.
 
-Order fixes by impact (biggest score gain first). Re-score after fixes if the user wants.
+## 5. Script, read aloud, runtime
 
-### Phase 4 — LOCK
+Lines first, then the shot table: number, seconds, framing, action, exact dialogue. Characters talk themselves, no narrator voiceover unless the format calls for it.
 
-Once the idea scores SHIP (or the user accepts the fixes), lock it and produce:
+Read the script aloud, mandatory. A stumble or silly line gets rewritten plainer and shorter. Checks: dodging and interruption, distinct voices, nobody explains what both already know, identity named in speech early, the liar's gain visible, believable reactions over shouting. A generated-sounding line means rewrite the beat messier, not a word swap.
 
-1. **Character bible** — every named character with a fixed description: age, build, skin tone, hair, wardrobe, distinguishing feature. These exact words are reused in every prompt so the character stays consistent.
-2. **Shot list** — numbered shots with duration, camera, action, and dialogue or voiceover. Total duration must match the target platform.
-3. **Image prompts** — one per shot, using the character bible wording.
-4. **Video prompts** — one per shot, describing motion, camera move, and duration.
-5. **Continuity notes** — wardrobe, location, time of day, props that must not change between shots.
+Runtime estimator: English dialogue runs about 2.8 to 3.2 words per second, each visible action beat adds 1.5 to 2.5 seconds. Over target means cut a beat, never speed dialogue. New story first episode stays small: 30 to 45 seconds, 2 to 3 people, one room. A proven serial can run 45 to 60 seconds with a retention beat at least every 5 seconds. Durations in `references/platform-presets.md`.
 
-Use the templates in `references/prompt-templates.md`.
+Risky-shot table before credits: readable text, phone screens, letters, signatures, both sides of a door, glass and gaps, props that must survive a cut, angles the room reference does not show, crowd sync. Each flag needs a safer alternative shot.
 
-### Phase 5 — GENERATE
+Generation units: split at natural breaks, never mid-line or mid-gesture. A location change starts a new unit. A clip opens and ends in motion, not frozen. Unit length matches the actual model slot, not a fixed long default.
 
-Output copy-paste blocks, grouped by tool. Ask which generator the user uses, or default to a generic format plus Midjourney, Runway, Kling, Veo and Sora variants. Then produce the **posting kit**: title, caption, hashtags, and a cover-image prompt.
+## 6. Cast, bible and pictures
 
-## Optional modules
+Lock the cast before clips: age, build, skin, hair, signature wardrobe colours, same face and clothes in every view. Bible long form for reference images, short form for video prompts, voice card plus one audition line per speaking character. Recurring props and room entrances listed. Look locked: palette, lighting, safe areas for captions. Both sides of the room locked, same furniture, props and light. No readable text or logos. A portrait reference beats a landscape sheet.
 
-Offer these when relevant, not every time:
+Never invent scars, moles, tattoos or piercings as identity anchors, models flip them. Fix pictures before clips, one change per fix, the rest exactly the same.
 
-- **Hook variants** — five alternative opening hooks, each scored, best one marked.
-- **A/B compare** — score two ideas side by side, recommend one.
-- **Series arc** — split one idea into 3-8 episodes with a cliffhanger each.
-- **Continuity check** — scan a finished shot list for wardrobe/location/time mismatches.
-- **Retention beat map** — mark hook, twist and payoff against the timeline.
-- **Compliance check** — flag fake testimonials, income or visa guarantees, and unverifiable claims.
+## 7. Clips: clip 1 test, prompt hygiene, takes log
 
-## Rules
+State clip 1 cost and total cost separately, verify the live balance, free credits first. Generate clip 1 only first. Check it normal, muted, and background only. Dialogue exact, faces stable, room clean. Pass means generate the rest, hook and ending clips early when budget is tight. Dialogue accuracy beats polish. Fail means fix one cause, retest on the same model and references, roll back if worse. The same hole after two rounds is a model limit, choose a safer shot.
 
-- Never invent testimonials, revenue figures, success rates or guarantees.
-- Never claim a video will go viral. Score the idea, not the outcome.
-- Do not generate video. Deliver prompts.
-- Keep character descriptions identical across every prompt.
-- If the user's idea is weak, say so plainly and show the fix.
-- Match duration to the platform preset in `references/platform-presets.md`.
+Prompt hygiene: filenames, ratio, episode number and headers stay outside the prompt body, attachments named above it, not inside. Only words in double quotes are spoken. Spell numbers as words in dialogue. No music or story sound effects inside generation, add them in the edit. Every character in scene has a goal, even silent. No two consecutive shots from the same camera unless deliberate. Mini prompt only: style, camera, lighting, characters, location, audio, exact lines. Bible wording verbatim, vertical 9:16. Templates in `references/prompt-templates.md`.
 
-## Output contract
+Takes and QC log: never overwrite takes, each take gets a verdict. Dialogue diff: line changed, line not said, extra speech. Rank findings blocker, major, minor. A repair changes one or two sentences targeting the cause.
 
-Every full run ends with, in this order:
+## 8. Edit
 
-1. Story Card
-2. Score table + verdict
-3. Fix list (if any)
-4. Character bible
-5. Shot list
-6. Image prompts
-7. Video prompts
-8. Posting kit
+Cut one scene, not stuck clips: reaction shots, a pause after the hurt line, music ducked under voices that stay clear on a phone, backgroundless captions timed to speech and clear of faces and platform UI, key words highlighted. The opening asks why, it does not answer. The last second sits mid-decision. Loudness near -14 LUFS. Watch at phone size before calling it done.
 
-Deliver as clean markdown the user can copy.
+## 9. Post via manifest, then retention
+
+Posting kit, short: hook caption plus a team or binary question, native AI disclosure where the platform offers it, pinned choice comment where allowed, story share, light engagement with drama pages, live link saved after posting.
+
+Episode manifest, one row per platform: episode, platform, scheduled time, AI disclosure on or off, exact caption, live link, pinned comment status, story share status, views, likes, comments, followers, retention read, biggest drop second, one fix carried to the next episode. Verify each slot on its own platform and channel before reporting done, guard duplicates. This catches missing schedules and caption errors.
+
+Judge a serial after 10 episodes on impressions, retention, follows per 1,000 views and comment rate, not on one episode. Retention review a day or two after posting: biggest drop second, what was on screen and said, fix that one thing next episode. Views without follows means the ending or pinned choice is weak.
+
+## Pre-post check
+
+Speaking in the first second. Muted, still clear who is caught. Faces, clothes and voices consistent. Words audible, captions match. No cringe line survived. Last second needs the next part. AI disclosure and manifest row ready.
+
+## Hard rules
+
+- No invented testimonials, revenue figures, success rates or guarantees. Odds plain, numbers first.
+- Bible wording identical across prompts. Total duration matches the target.
+- Recurring cast and world for a serial, original story every time, references for skeleton only.
+
+## Output
+
+Short by default: Story Card, score line and verdict, chosen version first line, twist beats, script, risky shots, clip 1 cost and total cost. Expand only the part asked about or the part that is weak. After posting: manifest numbers and one fix.
