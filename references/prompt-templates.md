@@ -2,57 +2,55 @@
 
 ## Character bible entry
 
+Long form, for reference images:
+
 ```
 NAME: <name>
 AGE: <age>
 BUILD: <height, build>
 SKIN: <tone>
 HAIR: <style, colour>
-FACE: <distinguishing feature>
 WARDROBE: <exact outfit, colours>
+VOICE: <voice card, plus one audition line>
 ```
 
-Reuse this wording verbatim in every image and video prompt for that character.
+Short form, for video prompts: name, age, hair, wardrobe colours, in one line.
+
+Reuse the wording verbatim in every prompt for that character. Never invent scars, moles, tattoos or piercings as identity anchors, models flip them.
 
 ## Image prompt
 
 ```
-<shot type>, <character bible wording>, <action>, <setting>, <time of day>, <lighting>, <mood>, <lens>, vertical 9:16, cinematic, photorealistic
-```
-
-Example:
-```
-Close-up, Naomi, 29, slim, dark brown skin, short natural hair, gold hoop earrings, cream blouse, her smile freezing as she looks at a phone, bright salon interior, afternoon, soft window light, tense, 50mm, vertical 9:16, cinematic, photorealistic
+<shot type>, <character bible wording>, <action>, <setting>, <time of day>, <lighting>, <mood>, <lens>, vertical 9:16
 ```
 
 ## Video prompt
 
-```
-<shot type>, <character bible wording>, <motion>, <camera move>, <duration>, <setting>, <lighting>, vertical 9:16, cinematic
-```
+Mini prompt only. Filenames, ratio, episode number and headers stay outside the prompt body. Only words in double quotes are spoken. Spell numbers as words in dialogue. No music or story sound effects inside generation, add them in the edit.
 
-Example:
 ```
-Close-up, Naomi, 29, slim, dark brown skin, short natural hair, gold hoop earrings, cream blouse, her smile slowly falling, slow push in, 4 seconds, bright salon interior, soft window light, vertical 9:16, cinematic
+<shot type and camera move>, <style>, <lighting>, <characters, short bible form>, <location>, <action>, <exact lines in double quotes>, <duration>
 ```
-
-## Tool variants
-
-- **Midjourney:** append `--ar 9:16 --style raw --v 6`
-- **Runway / Kling / Veo / Sora:** lead with the motion, keep under 40 words, state duration
-- **Generic:** the base template above
 
 ## Shot list row
 
 ```
-SHOT <n> | <duration>s | <camera> | <action> | <dialogue or VO>
+SHOT <n> | <duration>s | <camera> | <action> | <exact dialogue>
+```
+
+Runtime check: English dialogue runs about 2.8 to 3.2 words per second, each visible action beat adds 1.5 to 2.5 seconds. Over target means cut a beat, never speed dialogue.
+
+## Risky-shot row
+
+```
+SHOT <n> | RISK: <readable text, screen, letter, signature, door, glass, prop, unseen angle> | SAFER: <alternative shot>
 ```
 
 ## Posting kit
 
 ```
 TITLE: <under 60 characters>
-CAPTION: <one hook line + one line of context + CTA>
-HASHTAGS: <8-12, mix broad and niche>
-COVER PROMPT: <image prompt for the thumbnail>
+CAPTION: <hook line + team or binary question>
+AI DISCLOSURE: <native label on or off>
+LINK: <live link after posting>
 ```
