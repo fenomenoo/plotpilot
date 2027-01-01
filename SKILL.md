@@ -1,6 +1,6 @@
 ---
 name: plotpilot
-description: One skill for short-form drama end to end. Validate an idea before spending generation credits, score it SHIP, FIX or KILL, then build the micro drama episode: twist plan, script, cast bible, shot list, prompts, clip 1 test, edit, posting manifest and retention read. Use for micro drama, serialized story and skit ideas for TikTok, Reels, Shorts and Facebook, hook variants and A/B idea comparison.
+description: "One skill for short-form drama end to end. Validate an idea before spending generation credits, score it SHIP, FIX or KILL, then build the micro drama episode with twist plan, script, cast bible, shot list, prompts, clip 1 test, edit, posting manifest and retention read. Use for micro drama, serialized story and skit ideas for TikTok, Reels, Shorts and Facebook, hook variants and A/B idea comparison."
 ---
 
 # PlotPilot
