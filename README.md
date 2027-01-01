@@ -13,6 +13,17 @@ One skill for short-form drama end to end. It validates a micro drama idea befor
 7. **Clip 1 test** - generate the first clip only, QC dialogue and faces, then spend on the rest.
 8. **Edit and post** - captions, loudness, AI disclosure, per-platform manifest, retention review.
 
+## Modes
+
+- **Score only** - quick idea check, stops after the fix step.
+- **Build episode** - full flow, idea to posted episode.
+- **Review posted** - retention read and one fix for the next episode.
+
+## Changelog
+
+- 2.1, 2027-01-01: modes added, references load only when their step arrives.
+- 2.0, 2027-01-01: micro drama production merged into PlotPilot as one skill, trimmed, score gate to retention.
+
 ## Install
 
 Copy this folder into your skills directory, or point your agent at `SKILL.md`.

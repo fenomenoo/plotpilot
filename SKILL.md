@@ -9,6 +9,17 @@ One skill, not a stack of separate drama skills. It decides if an idea deserves 
 
 Labour split: the agent writes, scores, plans and checks. The creator decides what feels off. Every fix note says where, what is wrong, what instead, and what stays unchanged. One change at a time in pictures and clips. State the price before any remake.
 
+Version 2.1, 2027-01-01. One section changes per commit, changelog in README.
+
+## Modes, pick first
+
+- **Score only** for a quick idea check, hook variant or A/B comparison. Run sections 1 to 3, then stop. Do not load production references, do not write prompts.
+- **Build episode** for a chosen idea. Run sections 1 to 9 in order.
+- **Review posted** for numbers after posting. Run section 9 retention and the pre-post check in reverse, then carry one fix into the next episode.
+- No mode named means infer from the ask. "Is this good" is Score only. "Make episode 4" is Build episode.
+
+Load a reference file only when its step arrives: tropes in section 1, rubric in section 2, platform presets in section 5, prompt templates in section 7. Never load all references upfront.
+
 ## 1. Story Card
 
 Always start here, keep it short: logline (protagonist + want + obstacle + stakes), protagonist want and flaw, obstacle, concrete stakes, hook in the first 1 to 3 seconds, twist, ending, setting, one specific detail that stops it being generic, and the trope engine named (betrayal, hidden truth, class and money, revenge, sacrifice, mistaken identity). See `references/tropes.md`.
